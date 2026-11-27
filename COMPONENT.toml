@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-craft-deck"
+version = "0.1.0"
+category = "craft"
+description = "Craft presentation deck builder for SigmaOS"
