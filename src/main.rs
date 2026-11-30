@@ -10,7 +10,7 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["libreoffice","onlyoffice-desktopeditors"];
+const CANDIDATES: &[&str] = &["libreoffice", "onlyoffice-desktopeditors"];
 
 #[derive(Parser)]
 #[command(name = "sigmaos-craft-deck", about = "Craft presentations for SigmaOS")]
@@ -60,7 +60,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-deck: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-deck: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-deck: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },
