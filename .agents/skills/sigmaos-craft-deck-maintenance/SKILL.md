@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-deck-maintenance
-description: Maintain SigmaOS-craft-deck (system): Craft presentation deck builder for SigmaOS
+description: "Maintain SigmaOS-craft-deck (system): Craft presentation deck builder for SigmaOS"
 ---
 
 # SigmaOS-craft-deck Maintenance & Parity Skill
