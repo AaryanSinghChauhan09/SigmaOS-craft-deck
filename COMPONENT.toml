@@ -3,6 +3,7 @@ name = "SigmaOS-craft-deck"
 version = "0.1.0"
 category = "craft"
 description = "Craft presentation deck builder for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
